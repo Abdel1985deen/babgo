@@ -13,7 +13,7 @@
 <div id="cd" class="t" style="margin-top:8px"></div><div id="map" class="h"></div></div>
 <div class="c"><b>Messagerie</b> <button class="b o h" id="callb" style="margin:8px 0">📞 Appeler mon coiffeur</button><div id="chat"></div><input id="msg" placeholder="Écrire un message…"><button class="b o" id="send">Envoyer</button></div>
 <button class="b h" id="pay"></button><button class="b h" id="fin">Confirmer que la coiffure est terminée</button><button class="b h" id="nv">Nouvelle demande</button></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script><script src="lieux.js"></script><script src="app.js"></script><script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script><script src="lieux.js"></script><script src="app.js"></script><script src="fete.js"></script><script>
 if(location.search.includes('reset')){localStorage.clear();location.replace('/client.html')}
 window.onerror=(m)=>{const d=document.createElement('div');d.className='e';d.style.padding='8px';d.textContent='Erreur : '+m;document.body.prepend(d)};
 let cid=localStorage.cid,reg=false,g='F',sel='',cat='',q='',CAT=[],pos=JSON.parse(localStorage.pos||'null'),rid=localStorage.rid,map,mc,mp;if(!rid)pos=null;

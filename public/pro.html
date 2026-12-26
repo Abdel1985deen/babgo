@@ -16,7 +16,7 @@
 <input id="crn" placeholder="Nom (ex : Knotless bob avec perles)" maxlength="60"><input id="crp" type="number" inputmode="numeric" placeholder="Votre prix en FCFA (ex : 12000)">
 <select id="crm"><option value="60">Durée : 1 h</option><option value="90">1 h 30</option><option value="120">2 h</option><option value="180" selected>3 h</option><option value="240">4 h</option><option value="300">5 h</option><option value="420">7 h</option></select>
 <div class="pk" data-n="cphoto" data-l="Photo de votre création" data-f="environment" data-a="image/*"></div><div class="m" id="crmsg"></div><button class="b" id="cradd">Publier dans le catalogue</button></div></div></div>
-<script src="lieux.js"></script><script src="app.js"></script><script>
+<script src="lieux.js"></script><script src="app.js"></script><script src="fete.js"></script><script>
 const LI=lieux({dep:'dep',com:'com',qt:'qt',qx:'qx'});$('loc').onclick=()=>detect(LI);
 let id=localStorage.pid,pos,online=false,S;
 navigator.geolocation&&navigator.geolocation.watchPosition(p=>pos=[p.coords.latitude,p.coords.longitude],()=>{},{enableHighAccuracy:true});
